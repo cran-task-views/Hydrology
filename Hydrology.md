@@ -212,6 +212,9 @@ the maintainer of that package.
     the National Oceanic and Atmospheric Administration (NOAA)
     [Integrated Surface Database (ISD)](https://www.ncdc.noaa.gov/isd).
 
+-   `r pkg("readnoaa")`: Client for NOAA climate data, including
+    GHCN-Daily station records and the 1991-2020 climate normals.
+
 -   `r github("AgRoMeteorologiaINTA/agromet")`: agrometeorological functions to calculate climatic and hydrological indices and statistics from tidy data. 
 
 ## Data analysis
@@ -431,6 +434,10 @@ the maintainer of that package.
     <ISBN: 978-0-471-33217-6>. Joo J et al. (2014)
     [doi:10.3390/w6010045](doi:10.3390/w6010045). Restrepo-Posada P,
     Eagleson P (1982) [doi:10.1016/0022-1694(82)90136-6](doi:10.1016/0022-1694(82)90136-6).
+
+-   `r pkg("climatekit")`: Computes the ETCCDI and ET-SCI climate
+    indices, including SPI, SPEI and heatwave measures, from daily
+    station data.
 
 ### Other
 
